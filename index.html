@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="ARO WORLDWIDE – Where Art, Culture & Entertainment meet Commerce. Events, tickets, merchandise & brand promotion." />
+
+  <title>Aro Worldwide</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Icons -->
+  <script src="https://kit.fontawesome.com/a2e0e6ad3f.js" crossorigin="anonymous"></script>
+
+  <style>
+    :root {
+      --primary: #000;
+      --accent: #f5c400;
+      --light: #f9f9f9;
+      --dark: #222;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: var(--light);
+      color: var(--dark);
+      line-height: 1.6;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    header {
+      background: #fff;
+      padding: 1rem;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    nav h1 {
+      font-size: 1.2rem;
+      font-weight: 700;
+    }
+
+    nav ul {
+      list-style: none;
+      display: none;
+      gap: 1rem;
+    }
+
+    nav ul li {
+      font-size: 0.9rem;
+    }
+
+    .menu-btn {
+      font-size: 1.4rem;
+      cursor: pointer;
+    }
+
+    section {
+      padding: 3rem 1rem;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 4rem 1rem;
+      background: linear-gradient(to right, #000, #333);
+      color: #fff;
+    }
+
+    .hero h2 {
+      font-size: 1.8rem;
+      margin-bottom: 1rem;
+    }
+
+    .hero p {
+      font-size: 0.95rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .btn {
+      background: var(--accent);
+      color: #000;
+      padding: 0.7rem 1.4rem;
+      border-radius: 5px;
+      font-weight: 600;
+      display: inline-block;
+      margin: 0.3rem;
+    }
+
+    .grid {
+      display: grid;
+      gap: 1.5rem;
+    }
+
+    .card {
+      background: #fff;
+      padding: 1.5rem;
+      border-radius: 10px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+    }
+
+    iframe {
+      width: 100%;
+      border: 0;
+      border-radius: 10px;
+      height: 250px;
+    }
+
+    form input, form textarea {
+      width: 100%;
+      padding: 0.7rem;
+      margin-bottom: 1rem;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+
+    footer {
+      background: #000;
+      color: #fff;
+      padding: 2rem 1rem;
+      text-align: center;
+    }
+
+    footer p {
+      font-size: 0.85rem;
+      margin: 0.3rem 0;
+    }
+
+    .socials a {
+      margin: 0 0.5rem;
+      font-size: 1.2rem;
+      color: var(--accent);
+    }
+
+    /* Desktop */
+    @media (min-width: 768px) {
+      nav ul {
+        display: flex;
+      }
+      .menu-btn {
+        display: none;
+      }
+      .grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+      .hero h2 {
+        font-size: 2.4rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <nav>
+    <h1>ARO WORLDWIDE</h1>
+    <i class="fas fa-bars menu-btn" onclick="toggleMenu()"></i>
+    <ul id="menu">
+      <li><a href="#about">About</a></li>
+      <li><a href="#events">Events</a></li>
+      <li><a href="#store">Store</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Art. Culture. Entertainment. Commerce.</h2>
+  
+    <h3>
+      Welcome to Aro Worldwid.</h3>
+  <p>Aro Wrld is a platform where culture meets commerce.</p>
+   
+   <p>Visit us at 14, Isiaka Jimoh Agric-Isawo, Ikorodu, Lagos or shop online.</p>
+  </p>
+  <a href="#events" class="btn">Buy Tickets</a>
+  <a href="#contact" class="btn">Contact Us</a>
+</section>
+
+<section id="about">
+  <h2>About Us</h2>
+  <p>
+    Aro Worldwide connects brands and audiences through culture-driven 
+    entertainment. We promote artistes, manage events, drive brand ambassadorship,
+    and sell merchandise that tells real stories.
+  </p>
+</section>
+
+<section id="events">
+  <h2>Upcoming Events</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Easter Fiesta</h3>
+      <p>Coming Soon – Mowe</p>
+      <a class="btn">Book Ticket</a>
+    </div>
+    <div class="card">
+      <h3>Ileya Fiesta 2026</h3>
+      <p>Ikorodu</p>
+      <a class="btn">Reserve Table</a>
+    </div>
+  </div>
+</section>
+
+<section id="store">
+  <h2>Merchandise & Tickets</h2>
+  <div class="grid">
+    <div class="card">Jerseys & Custom Prints</div>
+    <div class="card">Fez Caps</div>
+    <div class="card">VIP Tables & Event Packages</div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact Us</h2>
+  <form>
+    <input type="text" placeholder="Your Name" required />
+    <input type="email" placeholder="Your Email" required />
+    <textarea rows="4" placeholder="Your Question"></textarea>
+    <button class="btn" type="submit">Send Message</button>
+  </form>
+
+  <iframe
+    src="https://www.google.com/maps?q=14%20Isiaka%20Jimoh%20Agric-Isawo%20Ikorodu%20Lagos&output=embed">
+  </iframe>
+</section>
+
+<footer>
+<strong>
+  </p>+234 816 179 2955</p>
+  <p>omomummy.ome@gmail.com</p>
+  <p>📍 14, Isiaka Jimoh Agric-Isawo, Ikorodu, Lagos</p>
+<strong>
+  <div class="socials">
+    <a href="https://instagram.com/aroworldwide" target="_blank"><i class="fab fa-instagram"></i></a>
+    <a href="https://facebook.com/aroworldwide" target="_blank"><i class="fab fa-facebook"></i></a>
+  </div>
+
+  <p>© 2026 Aro Worldwide</p>
+</footer>
+
+<script>
+  function toggleMenu() {
+    const menu = document.getElementById("menu");
+    menu.style.display = menu.style.display === "flex" ? "none" : "flex";
+    menu.style.flexDirection = "column";
+  }
+</script>
+
+</body>
+</html>
